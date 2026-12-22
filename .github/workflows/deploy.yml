@@ -1,4 +1,4 @@
-name: Deploy midulcehasian.github.io to GitHub Pages
+name: Deploy paramiamor to GitHub Pages
 
 on:
   push:
