@@ -1,4 +1,4 @@
-name: Deploy UntukHasianku to GitHub Pages
+name: Deploy midulcehasian.github.io to GitHub Pages
 
 on:
   push:
